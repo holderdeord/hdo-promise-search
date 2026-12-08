@@ -91,5 +91,23 @@
   },
   "eslintConfig": {
     "extends": "react-app"
+  },
+  "overrides": {
+    "deep-extend@<0.5.1": "0.5.1",
+    "form-data@>=2.0.0 <2.5.4": "2.5.4",
+    "fsevents@>=1.0.0 <1.2.13": "1.2.13",
+    "handlebars@>=4.0.0 <4.7.10": "4.7.10",
+    "json-schema@<0.4.0": "0.4.0",
+    "loader-utils@>=1.0.0 <1.4.1": "1.4.1",
+    "macaddress@<0.2.9": "0.2.9",
+    "minimist@<0.2.4": "0.2.4",
+    "minimist@>=1.0.0 <1.2.6": "1.2.6",
+    "proxy-addr@>=2.0.0 <2.0.8": "2.0.8",
+    "searchkit": {
+      "lodash": "4.17.12"
+    },
+    "sha.js@>=2.0.0 <2.4.12": "2.4.12",
+    "url-parse@>=1.0.0 <1.5.8": "1.5.8",
+    "websocket-driver@<0.7.5": "0.7.5"
   }
 }
